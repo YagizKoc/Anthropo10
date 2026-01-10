@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8bfcc85b9640745409535bcf91c2c4e4, type: 3}
   m_Name: Card0000 2
   m_EditorClassIdentifier: 
-  cardID: 0
+  cardID: 2
   cardName: Card0
   cardType: Resource
   cardAge: 1

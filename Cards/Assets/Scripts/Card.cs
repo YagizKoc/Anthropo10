@@ -10,6 +10,7 @@ public class Card : MonoBehaviour
     public string cardType;
     public int cardAge;
     public Sprite cardSprite;
+    public bool isCardSelected;
 
     void Start()
     {
@@ -23,5 +24,19 @@ public class Card : MonoBehaviour
 
         SpriteRenderer spriteRenderer = GetComponentInChildren<SpriteRenderer>();
         spriteRenderer.sprite = cardSprite;
+    }
+
+    void CardHover() 
+    {
+        
+    }
+    void CardSelect() 
+    { 
+        isCardSelected = true;
+    }
+
+    void CardDeselect()
+    {
+        isCardSelected = false;
     }
 }

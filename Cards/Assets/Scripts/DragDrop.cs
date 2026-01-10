@@ -5,6 +5,7 @@ public class DragDrop : MonoBehaviour, IPointerDownHandler, IBeginDragHandler, I
 {
     private Vector3 offset;
     private Camera mainCamera;
+    private bool cardDragging;
 
     private void Awake()
     {
@@ -26,10 +27,11 @@ public class DragDrop : MonoBehaviour, IPointerDownHandler, IBeginDragHandler, I
     {
         Vector3 worldPos = mainCamera.ScreenToWorldPoint(new Vector3(eventData.position.x, eventData.position.y, mainCamera.WorldToScreenPoint(transform.position).z));
         transform.position = worldPos + offset;
+        cardDragging = true;
     }
 
     public void OnEndDrag(PointerEventData eventData)
     {
-        
+        cardDragging = false;
     }
 }
